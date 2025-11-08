@@ -1,0 +1,3 @@
+Customer Segmentation for E-commerce
+
+Built an end-to-end pipeline: synthetic data generation (15K transactions, 2K customers) → RFM + behavioral feature engineering → PCA dimensionality reduction → K-Means & DBSCAN clustering → automated profiling & business recommendations. Deliverables: customer_segments.csv, visualizations (6 figures), summary report, SQLite DB. See REPORT.pdf for full details.

@@ -1,0 +1,13 @@
+Customer Segmentation for E-commerce — Executive Summary
+
+Objective: Build a reproducible pipeline to generate synthetic e-commerce data, engineer customer features (RFM + behavioral), and produce customer segments with K‑Means and DBSCAN for actionable marketing insights.
+
+Dataset: Synthetic dataset produced (15,000 transactions; 2,000 customers). Processed features for 1,993 active customers.
+
+Method: RFM + additional behavior features, RobustScaler for scaling, PCA for dimensionality reduction (88.6% cum. variance with 3 PCs), K‑Means (evaluated 2–7 clusters) and DBSCAN. Clusters profiled and named automatically.
+
+Key findings: K‑Means suggested k=2 (by silhouette); for interpretation we fit k=4 producing 4 profiles: High‑Value Loyal, Active Frequent, and two Low‑Value groups. DBSCAN produced 1 major cluster + 2 noise points under chosen hyperparameters.
+
+Artifacts: data/, sql/ecommerce.db, results/customer_segments.csv, results/summary_report.txt, results/figures/*.png. Full report: REPORT.md (convert to PDF for submission).
+
+Note: If the upload form limits comment size, attach the PDF report and paste this short summary into the comment field instead of the entire report.

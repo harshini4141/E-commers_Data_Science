@@ -1,0 +1,84 @@
+================================================================================
+=============== CUSTOMER SEGMENTATION ANALYSIS - SUMMARY REPORT ================
+================================================================================
+
+Generated on: 2025-11-08 09:49:57
+
+================================================================================
+
+1. DATASET OVERVIEW
+--------------------------------------------------------------------------------
+Total Customers Analyzed: 1993
+Features Used for Clustering: 13
+
+2. OPTIMAL CLUSTER NUMBER (K-MEANS)
+--------------------------------------------------------------------------------
+Optimal K: 2
+Silhouette Score: 0.530
+Davies-Bouldin Index: 0.700
+
+3. CUSTOMER SEGMENT PROFILES (K-MEANS)
+--------------------------------------------------------------------------------
+
+Cluster 0: Low-Value Occasional Buyers
+  Size: 249 customers (12.5%)
+  Recency: 289.5 days (avg)
+  Frequency: 3.4 purchases (avg)
+  Monetary: $103.42 (avg)
+  Avg Order Value: $30.36
+  Category Diversity: 2.8
+  Top Category: Beauty
+
+Cluster 1: High-Value Loyal Customers
+  Size: 386 customers (19.4%)
+  Recency: 6.2 days (avg)
+  Frequency: 13.4 purchases (avg)
+  Monetary: $3335.79 (avg)
+  Avg Order Value: $250.25
+  Category Diversity: 6.6
+  Top Category: Toys
+
+Cluster 2: Low-Value Occasional Buyers
+  Size: 597 customers (30.0%)
+  Recency: 54.2 days (avg)
+  Frequency: 5.2 purchases (avg)
+  Monetary: $213.78 (avg)
+  Avg Order Value: $41.97
+  Category Diversity: 3.8
+  Top Category: Beauty
+
+Cluster 3: Active Frequent Buyers
+  Size: 761 customers (38.2%)
+  Recency: 20.6 days (avg)
+  Frequency: 7.7 purchases (avg)
+  Monetary: $716.76 (avg)
+  Avg Order Value: $93.85
+  Category Diversity: 5.0
+  Top Category: Toys
+
+4. BUSINESS RECOMMENDATIONS
+--------------------------------------------------------------------------------
+
+Low-Value Occasional Buyers:
+  • Target with promotional campaigns and discounts
+  • Send re-engagement emails
+  • Identify barriers to more frequent purchases
+
+High-Value Loyal Customers:
+  • Focus on retention with VIP programs and exclusive offers
+  • Encourage referrals with rewards
+  • Provide premium customer service
+
+Low-Value Occasional Buyers:
+  • Target with promotional campaigns and discounts
+  • Send re-engagement emails
+  • Identify barriers to more frequent purchases
+
+Active Frequent Buyers:
+  • Implement loyalty programs to increase retention
+  • Cross-sell and upsell opportunities
+  • Send personalized product recommendations
+
+================================================================================
+END OF REPORT
+================================================================================

@@ -1,0 +1,1 @@
+E-commerce segmentation: RFM features, PCA, K-Means/DBSCAN. Outputs: CSV, plots, report. See REPORT.pdf.

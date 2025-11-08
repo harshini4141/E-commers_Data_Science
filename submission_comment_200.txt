@@ -1,0 +1,1 @@
+E-commerce customer segmentation pipeline: data generation → RFM feature engineering → PCA → K-Means/DBSCAN clustering. Outputs: segments.csv, 6 visualizations, summary report, SQLite DB. Full report in REPORT.pdf.
